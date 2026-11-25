@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+state.json
+live.log
+data/
+output/
+.pytest_cache/
+.venv/
+
+# Secrets (the bot needs none; keep it that way)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
