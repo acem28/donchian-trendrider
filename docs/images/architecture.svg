@@ -1,0 +1,42 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1250' height='276' viewBox='0 0 1250 276'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#475569'/></marker></defs>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='30' y='38' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='20' font-weight='700' fill='#0f172a'>Donchian TrendRider: one strategy core, two harnesses</text>
+<text x='145.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>DATA</text>
+<rect x='30' y='92.0' width='230' height='64' rx='10' fill='#eef2ff' stroke='#6366f1' stroke-width='1.5'/>
+<text x='145.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>fetch_data.py</text>
+<text x='145.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>MT5 history -&gt; CSV</text>
+<rect x='30' y='182.0' width='230' height='64' rx='10' fill='#eef2ff' stroke='#6366f1' stroke-width='1.5'/>
+<text x='145.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Live MT5 feed</text>
+<text x='145.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>closed H4 bars</text>
+<text x='465.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>STRATEGY CORE (PURE)</text>
+<rect x='350' y='92.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>indicators.py</text>
+<text x='465.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>EMA, slope, ATR, ADX, Donchian</text>
+<rect x='350' y='182.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>strategy.py</text>
+<text x='465.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>regime gate, entries, sizing, exits</text>
+<text x='785.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>HARNESSES</text>
+<rect x='670' y='92.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>backtest.py</text>
+<text x='785.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>event loop, IS / OOS stats</text>
+<rect x='670' y='182.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>live_runner.py</text>
+<text x='785.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>dry | trade, safety rails</text>
+<text x='1105.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>OUTPUTS / BROKER</text>
+<rect x='990' y='92.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Trade log + equity curve</text>
+<text x='1105.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>output/</text>
+<rect x='990' y='182.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>mt5_broker.py</text>
+<text x='1105.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>magic-number isolated orders</text>
+<path d='M260 124.0 C305.0 124.0 305.0 124.0 350 124.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M260 214.0 C305.0 214.0 305.0 214.0 350 214.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M465.0 156.0 C465.0 156.0 465.0 182.0 465.0 182.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M580 214.0 C625.0 214.0 625.0 124.0 670 124.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M580 214.0 C625.0 214.0 625.0 214.0 670 214.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='625.0' y='208.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>same primitives</text>
+<path d='M900 124.0 C945.0 124.0 945.0 124.0 990 124.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M900 214.0 C945.0 214.0 945.0 214.0 990 214.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='945.0' y='208.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>orders (trade mode)</text>
+</svg>
